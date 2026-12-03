@@ -149,6 +149,7 @@ the November ones were each made from a public notebook version listed above.
 | 2026-11-28 | **33.31053** (notebook C v60, submission 59066941; nothing left to merge, the page carries goodpjw2008's 33.29024 chemistry and DQI `b183c793` with maoxin123's new invsqrt `6709af70` at 60,658.40; the same 18 files as the public merge of Konrad, 33.31051) |
 | 2026-11-30 | **33.31439** (notebook C v62, submission 59134278; nothing left to merge, the page carries the 18 files of ozertuu's 33.31441 notebook: goodpjw2008's loaders, maoxin123's invsqrt `af767af2` (60,639.86), Konrad's DQI with two CX swapped `3bfc0146`, ozertuu's refitted table `cb4ff0b9`; board 33.31439 vs 33.31441 in his notebook is the shot draw) |
 | 2026-11-30 | **33.32790** (notebook C v65, submission 59157640; the page carries the 18 files of goodpjw2008's version 43 notebook: his loaders and table `1d30fb22` (cost 249,036,178.57), maoxin123's 36-qubit invsqrt `c52e0b94` with one CX pair swapped (`764422f0`, 60,566.50), Konrad's DQI `3fb3bafb`; an earlier run with Konrad's 33.32788 files scored 33.32788, submission 59155944) |
+| 2026-12-03 | **33.62285** (notebook C v68, submission 59277255; the 18 files of goodpjw2008's version 50 and ozertuu's notebook: invsqrt `19ac00a3` (Elias T.-H. Shieh's repair passes and Aaron Flouro's CCZ fold on maoxin123's `c52e0b94`, 60,127.79), Konrad's DQI `3fb3bafb`, Aaron Flouro's chemistry loaders with goodpjw2008's refitted table `91b65cdf` (244,309,440.86); +0.295 over the day before) |
 
 ## Evidence that other people used this work
 

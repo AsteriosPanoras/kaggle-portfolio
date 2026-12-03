@@ -114,6 +114,7 @@ on 2026-11-21 the top of the leaderboard is 33.34845 (team Z³C¹oherence, VERIF
 | 2026-11-28 | C v60 | **33.31053** | goodpjw2008's 33.29024 chemistry (T 13,108, lambda_eff 46.911489669) and DQI `b183c793` with maoxin123's invsqrt `6709af70` (cost 60,658.40); submission 59066941; final no-output text is v61 | the notebook's own run |
 | 2026-11-30 | C v62 | **33.31439** | the 18 files of ozertuu's 33.31441 notebook (T 13,108, lambda_eff 46.910659036, invsqrt `af767af2`, DQI `3bfc0146`, table `cb4ff0b9`); submission 59134278; final no-output text is v63 | the notebook's own run |
 | 2026-11-30 | C v65 | **33.32790** | the 18 files of goodpjw2008's version 43 notebook (T 13,108, lambda_eff 46.910599986, invsqrt `764422f0`, DQI `3fb3bafb`, table `1d30fb22`); submission 59157640 (v64, Konrad's 33.32788 files: 33.32788, submission 59155944); final no-output text is v66 | the notebook's own run |
+| 2026-12-03 | C v68 | **33.62285** | the 18 files of goodpjw2008's version 50 (invsqrt `19ac00a3`, DQI `3fb3bafb`, table `91b65cdf`, 15 loaders of Aaron Flouro's bundle; T 12,872, lambda_eff 46.863983); submission 59277255; final no-output text is v69 | other authors' files; page drawn with the Kaggle Notebook Style Kit |
 
 The full list of 50 submissions (including the October ones) with their descriptions is `kaggle competitions submissions` (VERIFIED on 2026-11-21);
 the scores of my November notebooks are in the [progression table](README.md#my-leaderboard-progression).
