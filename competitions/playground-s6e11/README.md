@@ -80,3 +80,23 @@ Found on 2026-11-17 by reading the latest source (and Kaggle metadata) of 389 pu
 The analysis stands on other people's public work, credited with links in the notebook: goodpjw2008 (nested OOF of a
 top-band stack, OOF bank, ladder notebooks with every probe), Areeb Ali (*Three Ladders* notebooks), amanatar, Moran Z,
 megayak, masayakawamata, daoviet and the other authors listed there. Their files keep their authors' licences.
+
+## Final result (competition closed 2026-11-30; read on 2026-12-04)
+
+The competition's private part decided the ranking. The notebook's thesis, that public-board gains from ladder steps
+mostly do not repeat, is what the private scores of my own submissions show
+(`kaggle competitions submissions -c playground-series-s6e11`, ROC-AUC):
+
+| Submission | Public | Private |
+|---|---:|---:|
+| SAFE: nested-CV stack with a recipe fixed in advance (2026-11-29) | 0.95279 | **0.94950** |
+| earlier board-steered files (2026-11-17, 2026-11-18) | 0.95452, 0.95481 | 0.94813, 0.94813 |
+| RISK: the top public ladder file of another author, as is, credited (2026-11-29) | 0.95794 | 0.94598 |
+| version 54/55 of the notebook: two public files of other authors combined (2026-11-30) | 0.95819 | 0.94457 |
+
+The best public score of my account (0.95819, rank 66 of 3,769 on the final public board) had the **lowest** private
+score of these four rows; the one with the lowest public score had the highest private score. Which two submissions
+I selected as finals, and my final private rank, are not recorded in this repository (unresolved here, not guessed).
+The public notebook was retitled "S6E11 | LB 0.95799 | Will the Top Survive Private?"; its latest source is in
+[`notebooks/s6e11-lb-0-95799-will-the-top-survive-private/`](notebooks/s6e11-lb-0-95799-will-the-top-survive-private/latest-2026-12-04.ipynb).
+It is also cited by another competitor's post-mortem: see [evidence/EXTERNAL_MENTIONS.md](../../evidence/EXTERNAL_MENTIONS.md).
