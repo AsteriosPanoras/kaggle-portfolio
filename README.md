@@ -1,6 +1,6 @@
 # Asterios Panoras: Kaggle portfolio
 
-**Kaggle profile: [kaggle.com/asteriospanoras](https://www.kaggle.com/asteriospanoras)** · **Kaggle Notebooks Expert** · 9 silver and 3 bronze notebook medals · Notebooks rank 181 of 56,908 (best 180) · 71 followers · 3 public writeups (all read on the profile page on 2026-12-04)
+**Kaggle profile: [kaggle.com/asteriospanoras](https://www.kaggle.com/asteriospanoras)** · **Kaggle Notebooks Master** · 11 silver and 4 bronze notebook medals · Notebooks rank 138 of 56,271 · Datasets Expert · 111 followers · 5 public writeups (all read on the profile page on 2026-12-29)
 
 I work on exact, verifiable optimisation and on honest evaluation. In November 2026 I published, in the Google Quantum
 AI *Verifiable Quantum Circuit Compilation* competition, public notebooks that held the best public notebook score
@@ -9,7 +9,7 @@ of every public circuit of the competition (16,100 downloads on 2026-11-20). Eac
 inputs where possible) and confirmed with the hosts' official verifiers, and other competitors adopted them within
 hours: 68 public notebooks by 49 other authors use or credit my work in this competition (55 / 41 at the full all-versions scan of 15 Nov, plus 13 notebooks and 8 authors found by three latest-version scans on 16 and 17 Nov), 33 of them
 shipping files I published first, byte for byte, or naming them in their receipts; 58 notebooks by 42 authors credit me by name in their text. That includes a top-of-the-leaderboard team: ThemBones, second on the public leaderboard on 2026-11-19 (31.64282), names the linear-programming angle re-solve from my public notebooks in the credits of its public release of 2026-11-20 (see the evening entry below). In my other public projects (Playground S6E11, Squares in Squares; counted on 2026-11-17, not rescanned) 21 further notebooks by 16 other authors use or credit my notebooks or datasets, see below. My first five public notebooks have won bronze medals (four in this competition, one in
-Playground S6E11), which made me a Kaggle Notebooks Expert. Since then I have also published a guide notebook and dataset for Santa 2026 (the Elf Calculator) and an error analysis for Name That LLM; their programs and pipelines are other authors' public work, credited in the notebooks. Every claim below links to a Kaggle page
+Playground S6E11), which made me a Kaggle Notebooks Expert (Notebooks Master since December 2026). Since then I have also published a guide notebook and dataset for Santa 2026 (the Elf Calculator) and an error analysis for Name That LLM; their programs and pipelines are other authors' public work, credited in the notebooks. Every claim below links to a Kaggle page
 you can open without an account.
 
 ## Ownership at a glance (read this first)
